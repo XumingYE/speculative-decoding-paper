@@ -1,0 +1,4 @@
+interface:
+  display_name: "投机解码论文写作与图表"
+  short_description: "从已核实的顶会口头报告论文中选取范例，撰写和审阅投机解码论文与实验图表"
+  default_prompt: "用 $speculative-decoding-paper 根据我的草稿和结果表改写摘要，并为核心实验设计一张图。"
